@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/VadsolaKishan/LeetCode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/VadsolaKishan/LeetCode/tree/master/0050-powx-n) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/VadsolaKishan/LeetCode/tree/master/0002-add-two-numbers) |
 | [0044-wildcard-matching](https://github.com/VadsolaKishan/LeetCode/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/VadsolaKishan/LeetCode/tree/master/0050-powx-n) |
 ## Array
@@ -56,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1652-defuse-the-bomb](https://github.com/VadsolaKishan/LeetCode/tree/master/1652-defuse-the-bomb) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/VadsolaKishan/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
